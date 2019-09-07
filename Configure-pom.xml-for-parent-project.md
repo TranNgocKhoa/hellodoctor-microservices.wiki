@@ -1,13 +1,14 @@
 In this project, I build project structure using Multi-module project with Maven. This project structure will make me more easier when manage my modules. I can create some common modules and import them to other modules. Moreover, I can execute common commands for all project like `mvn clean`, `mvn package`,...
 
-In parent project, I declare **packaging** tag like this:
+### In parent project, I declare **packaging** tag like this:
 ```
     <packaging>pom</packaging>
 ```
 
 This will tell Maven that I want to make this is a container of other modules, in other word, the project that aggregate other projects.
 
-Because of using **Java 11**, I declare these tags:
+
+### Because of using **Java 11**, I declare these tags:
 
 ```
     <!--for java 11-->
@@ -29,7 +30,7 @@ Because of using **Java 11**, I declare these tags:
     <!--for java 11-->
 ```
 
-There are many subprojects using **Spring Cloud**, so I declare **dependencyManagement** in `parent pom` file
+### There are many subprojects using **Spring Cloud**, so I declared **dependencyManagement** in `parent pom` file
 ```
     <dependencyManagement>
         <dependencies>
@@ -44,7 +45,7 @@ There are many subprojects using **Spring Cloud**, so I declare **dependencyMana
     </dependencyManagement>
 ```
 
-Finally, **modules** tag declares what are submodules in this project
+### Finally, **modules** tag declares what are submodules in this project
 
 ```
     <modules>
