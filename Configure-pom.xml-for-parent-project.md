@@ -30,7 +30,8 @@ This will tell Maven that I want to make this is a container of other modules, i
     <!--for java 11-->
 ```
 
-### There are many subprojects using **Spring Cloud**, so I declared **dependencyManagement** in `parent pom` file
+### dependencyManagement
+There are many subprojects using **Spring Cloud**, so I declared **dependencyManagement** in `parent pom` file
 ```
     <dependencyManagement>
         <dependencies>
